@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>برای تو عشقم ❤️</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div id="hearts"></div>
+
+<main class="container">
+
+<div class="scene active">
+<h1>برای تو عشقم ❤️</h1>
+<p>یه چیزی هست که دلم می‌خواد از ته قلبم بهت بگم...</p>
+<button onclick="start()">نامه‌مو بخون ❤️</button>
+</div>
+
+<div class="scene">
+<h1>عشقم...</h1>
+<p>نمی‌دونم از کجا شروع کنم...</p>
+<p>فقط می‌دونم دلم نمی‌خواد بینمون این همه ناراحتی و فاصله باشه.</p>
+</div>
+
+<div class="scene">
+<h1>ببخش منو...</h1>
+<p>می‌دونم حرفی که زدم دلت رو شکست.</p>
+<p>شاید باعث شدم فکر کنی با اولین سختی می‌خوام ازت دست بکشم.</p>
+</div>
+
+<div class="scene">
+<h1>اما عشقم...</h1>
+<p>منظورم این نبود که بودنت برام موقتیه.</p>
+<p>از حرفی که زدم واقعاً پشیمونم.</p>
+</div>
+
+<div class="scene">
+<h1>عشق یعنی...</h1>
+<p>عشق فقط خندیدن کنار هم توی روزای خوب نیست...</p>
+<p>عشق یعنی وقتی سخت می‌شه، برای هم تلاش کنیم و همدیگه رو بفهمیم.</p>
+</div>
+
+<div class="scene">
+<h1>یه خواهش دارم...</h1>
+<p>نمی‌خوام مجبورت کنم منو ببخشی.</p>
+<p>فقط امیدوارم یه فرصت داشته باشم تا با رفتارم نشون بدم چقدر برام عزیزی.</p>
+</div>
+
+<div class="scene">
+<div class="heart">❤️</div>
+<h1>ببخش منو عشقم...</h1>
+<p>هنوزم از ته قلبم دوستت دارم.</p>
+<h2>تو برام عزیزی ❤️</h2>
+</div>
+
+<div class="navigation">
+<button id="prev" onclick="change(-1)">قبلی</button>
+<span id="number"></span>
+<button id="next" onclick="change(1)">بعدی</button>
+</div>
+
+<button class="music" onclick="toggleMusic()" id="musicButton">
+♫ موسیقی روشن
+</button>
+
+</main>
+
+<script src="/static/script.js"></script>
+</body>
+</html>

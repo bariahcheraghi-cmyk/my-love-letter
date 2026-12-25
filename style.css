@@ -1,0 +1,139 @@
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;600;700&display=swap');
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    background: radial-gradient(circle, #54213f, #170d20, #08060d);
+    color: white;
+    font-family: Vazirmatn, Tahoma, sans-serif;
+    overflow: hidden;
+}
+
+.container {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 25px;
+    position: relative;
+    z-index: 2;
+}
+
+.scene {
+    display: none;
+    width: 100%;
+    max-width: 700px;
+    animation: fadeIn 1.3s ease;
+}
+
+.scene.active {
+    display: block;
+}
+
+h1 {
+    font-size: clamp(32px, 7vw, 55px);
+    color: #ffb6d5;
+    text-shadow: 0 0 25px #ff5ca8;
+}
+
+h2 {
+    color: #ffb6d5;
+}
+
+p {
+    font-size: 22px;
+    line-height: 2.2;
+    color: #f9dce9;
+}
+
+button {
+    border: 1px solid #ff9fc9;
+    background: #e84f91;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 30px;
+    font-family: inherit;
+    font-size: 16px;
+    cursor: pointer;
+    margin: 10px;
+    transition: .3s;
+}
+
+button:hover {
+    background: #ff78b3;
+    transform: scale(1.05);
+    box-shadow: 0 0 25px #ff78b3;
+}
+
+.navigation {
+    position: absolute;
+    bottom: 65px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.navigation button {
+    padding: 7px 17px;
+}
+
+.music {
+    position: absolute;
+    bottom: 15px;
+    font-size: 13px;
+    background: #6d2850;
+}
+
+.heart {
+    font-size: 90px;
+    animation: heartbeat 1.3s infinite;
+    filter: drop-shadow(0 0 25px #ff4d9d);
+}
+
+#hearts {
+    position: fixed;
+    inset: 0;
+    overflow: hidden;
+    pointer-events: none;
+}
+
+.floating-heart {
+    position: absolute;
+    bottom: -30px;
+    color: #ff8cbb;
+    animation: floatUp 9s linear forwards;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes heartbeat {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.2); }
+}
+
+@keyframes floatUp {
+    0% {
+        transform: translateY(0);
+        opacity: 0;
+    }
+    15% { opacity: .8; }
+    100% {
+        transform: translateY(-110vh);
+        opacity: 0;
+    }
+}
